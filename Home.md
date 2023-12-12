@@ -1,8 +1,9 @@
 # Welcome to the hello-world wiki!
 
-<img src = './title.jpg' width='80%' height='80%'>
+<img src = 'https://github.com/pcslave/hello-world/blob/main/%EC%A0%9C%EC%A3%BC%EC%A1%B0%EA%B4%80%EA%B4%91%EC%A7%80%EB%8F%84.jpg' width='80%' height='80%'>
 
 ---
+
 
 ## 프로젝트구성
 - Github workflow
